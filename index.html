@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minimalist Shop</title>
+    <meta name="description" content="A minimalist shop with wide white space and WhatsApp checkout.">
+    <meta property="og:title" content="Minimalist Shop" />
+    <meta property="og:description" content="Shop for minimalist products with easy WhatsApp checkout." />
+    <meta property="og:image" content="https://via.placeholder.com/600x400" />
+    <meta property="og:url" content="https://example.com" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>Minimalist Shop</header>
+
+    <section class="products" id="products-container"></section>
+
+    <button class="cart-btn" onclick="toggleCart()">🛒</button>
+
+    <div class="message-box" id="messageBox"></div>
+
+    <div class="cart-modal" id="cartModal" onclick="closeModalOnOutsideClick(event, 'cartModal')">
+        <div class="cart-content">
+            <h2>Cart</h2>
+            <div id="cartItems"></div>
+            <p><strong>Total: </strong><span id="cartTotal"></span></p>
+            <button class="btn" onclick="checkout()">Checkout via WhatsApp</button>
+            <div class="share-options">
+                <button onclick="shareCart()">🔗 Share Cart</button>
+            </div>
+            <button class="btn" onclick="toggleCart()">Close</button>
+        </div>
+    </div>
+
+    <div class="detail-modal" id="detailModal" onclick="closeModalOnOutsideClick(event, 'detailModal')">
+        <div class="detail-content" id="detailContent">
+            </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Minimalist Shop</p>
+        <div class="share-options">
+            <button onclick="shareSite()">🔗 Share Website</button>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+[
+    {
+        "name": "Minimalist Table Lamp",
+        "price": 100000,
+        "img": "https://placehold.co/800x600/C0C0C0/000000?text=Table lamp",
+        "description": "A table lamp with a modern and elegant design, perfect for a workspace or bedroom. Made from high-quality metal with a luxurious matte black finish. Equipped with an energy-saving LED light whose brightness can be adjusted."
+    },
+    {
+        "name": "Wooden Wall Clock",
+        "price": 200000,
+        "img": "https://placehold.co/800x600/C0C0C0/000000?text=Wall clock",
+        "description": "An aesthetic wall clock made from authentic teak wood. It adds a warm touch to home interiors with a minimalist design without numbers. The silent clock mechanism is ideal for bedrooms or reading rooms."
+    },
+    {
+        "name": "Wireless Headphones",
+        "price": 150000,
+        "img": "https://placehold.co/800x600/C0C0C0/000000?text=Wireless headphone",
+        "description": "Enjoy limitless music with these wireless headphones. Clear sound quality and a long-lasting battery for up to 40 hours. The ergonomic design is comfortable on the ears, ideal for all-day listening."
+    },
+    {
+        "name": "Bluetooth Speaker",
+        "price": 250000,
+        "img": "https://placehold.co/800x600/C0C0C0/000000?text=Bluetoth speaker",
+        "description": "A compact and powerful portable speaker. Easy Bluetooth connection, ideal for parties or travel. Equipped with a powerful bass and water resistance, perfect for outdoor use."
+    },
+    {
+        "name": "Black Bomber Jacket",
+        "price": 300000,
+        "img": "https://placehold.co/800x600/C0C0C0/000000?text=Bomber jacket",
+        "description": "A stylish bomber jacket that is comfortable and warm. Suitable for cold weather or completing a casual style. The lightweight material and soft inner lining keep you warm and trendy."
+    },
+    {
+        "name": "Plain White Shirt",
+        "price": 120000,
+        "img": "https://placehold.co/800x600/C0C0C0/000000?text=White shirt",
+        "description": "A plain cotton shirt with a soft material that doesn't wrinkle easily. The right choice for formal and casual events. The comfortable regular fit design is perfect for all-day wear."
+    }
+]
